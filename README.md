@@ -1,0 +1,1 @@
+Shamelessly stolen from [YOLOv3 From Scratch Using PyTorch](https://www.geeksforgeeks.org/computer-vision/yolov3-from-scratch-using-pytorch/) and re-implemented in pure numpy.
